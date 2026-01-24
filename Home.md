@@ -1,0 +1,28 @@
+## Welcome to the AreaScanner wiki!
+This page is available in [Russian](link-to-russian-page).
+
+---
+
+## AreaScanner Mod (Minecraft 1.21.4)
+
+**Requires:** MaLiLib *(this dependency may be removed in the future)*  
+**Type:** Client-side mod  
+
+### Description
+AreaScanner is a client-side Minecraft mod that allows you to select a specific region and scan it for particular blocks based on customizable criteria.
+
+### Where to Download
+You can download the latest release from the [Releases page](https://github.com/Alexresh/AreaScanner/releases).
+
+---
+
+## Wiki Pages (Coming Soon)
+- My First Scan  
+- Whitelists  
+- Configuration  
+- How It All Works  
+
+---
+
+## FAQ
+[FAQ page](link-to-faq) *(coming soon)*
