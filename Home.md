@@ -1,5 +1,5 @@
 ## Welcome to the AreaScanner wiki!
-Эта wiki также доступна на Русском [Russian](https://github.com/Alexresh/AreaScanner/wiki/RU-Home).
+Эта wiki также доступна на [Русском](https://github.com/Alexresh/AreaScanner/wiki/RU-Home).
 
 ---
 
