@@ -12,8 +12,8 @@ To perform a scan, you’ll need:
 
 1. Open the mod settings by pressing **Left Alt + ]** (default keybind).
 2. In the settings screen, click the **"Whitelists"** button in the bottom-left corner.
-3. You’ll see an empty whitelist selection screen. At the top, enter a name for your new whitelist — for this example, type `obsidian` — and click **Create**.
-4. A new button labeled `obsidian` will appear with an **X** next to it. Click the `obsidian` button to open the whitelist editor.
+3. You’ll see an empty whitelist selection screen. At the top, enter a name for your new whitelist - for this example, type `obsidian` - and click **Create**.
+4. A new button labeled `obsidian` will appear with an **X** (delete whitelist) next to it. Click the `obsidian` button to open the whitelist editor.
 
 > *If the UI appears too large or clipped, try reducing the GUI scale in Minecraft’s video settings.*
 
