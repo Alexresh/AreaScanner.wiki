@@ -78,7 +78,7 @@ To scan a 1000×1000 area from world origin:
    
 > **Tip**: Hover over the `+/-` buttons next to each coordinate field. You can adjust values using:
 > - **Left-click**, **Right-click**, or **Mouse wheel**
-> - Hold **Shift**, **Ctrl**, or **Alt** for finer/coarser adjustments
+> - Hold **Shift**, **Ctrl**, or **Alt** for coarser adjustments
 
 5. From the dropdown below, select your `obsidian.json` whitelist.
 6. Click **Start scan**.
