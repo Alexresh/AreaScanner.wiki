@@ -32,7 +32,8 @@ There are two ways to start a scan:
 
 Use the following syntax:
 `/scan area add <x1> <y1> <z1> <x2> <y2> <z2>`
-`/scam start <filename>.json`
+
+`/scan start <filename>.json`
 
 - `<x1 y1 z1>` and `<x2 y2 z2>` are opposite corners of the cubic region you want to scan.
 - `<filename>.json` is the name of your whitelist file (e.g., `obsidian.json`).
@@ -40,6 +41,7 @@ Use the following syntax:
 **Example:**  
 To scan a 1000×1000 area from world origin:
 `/scan area add 0 -63 0 1000 64 1000`
+
 `/scan start obsidian.json`
 
 #### What Happens Next?
