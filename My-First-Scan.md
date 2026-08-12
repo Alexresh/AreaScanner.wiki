@@ -31,6 +31,7 @@ There are two ways to start a scan:
 ### Option A: Using a Command
 
 Use the following syntax:
+
 `/scan area add <x1> <y1> <z1> <x2> <y2> <z2>`
 
 `/scan start <filename>.json`
