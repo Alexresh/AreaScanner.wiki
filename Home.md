@@ -3,7 +3,7 @@
 
 ---
 
-## AreaScanner Mod (Minecraft 1.21.4)
+## AreaScanner Mod (Minecraft 1.21.4, 1.21.10, 1.21.11, 26.2)
 
 **Requires:** MaLiLib *(this dependency may be removed in the future)*  
 **Type:** Client-side mod  
