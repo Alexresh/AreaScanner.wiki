@@ -18,7 +18,7 @@ You can download the latest release from the [Releases page](https://github.com/
 
 ## Wiki Pages (Coming Soon)
 - [My First Scan](https://github.com/Alexresh/AreaScanner/wiki/My-First-Scan)
-- Whitelists  
+- [Whitelists](https://github.com/Alexresh/AreaScanner/wiki/Whitelists)  
 - Configuration  
 - How It All Works  
 
